@@ -1,0 +1,23 @@
+Name,Age,Income($),Cluster,Segment
+Rob,27,70000,1,Budget Conscious
+Michael,29,90000,1,Budget Conscious
+Mohan,29,61000,1,Budget Conscious
+Ismail,28,60000,1,Budget Conscious
+Kory,42,150000,0,Premium Customers
+Gautam,39,155000,0,Premium Customers
+David,41,160000,0,Premium Customers
+Andrea,38,162000,0,Premium Customers
+Brad,36,156000,0,Premium Customers
+Angelina,35,130000,0,Premium Customers
+Donald,37,137000,0,Premium Customers
+Tom,26,45000,1,Budget Conscious
+Arnold,27,48000,1,Budget Conscious
+Jared,28,51000,1,Budget Conscious
+Stark,29,49500,1,Budget Conscious
+Ranbir,32,53000,1,Budget Conscious
+Dipika,40,65000,2,Mid-tier Earners
+Priyanka,41,63000,2,Mid-tier Earners
+Nick,43,64000,2,Mid-tier Earners
+Alia,39,80000,2,Mid-tier Earners
+Sid,41,82000,2,Mid-tier Earners
+Abdul,39,58000,2,Mid-tier Earners
